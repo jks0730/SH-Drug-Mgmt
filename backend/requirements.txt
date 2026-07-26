@@ -1,0 +1,12 @@
+Flask>=2.0
+Flask-SQLAlchemy>=3.0
+Flask-Migrate>=4.0
+Flask-JWT-Extended>=4.0
+Flask-CORS>=6.0
+python-dotenv>=0.21
+Werkzeug>=2.0
+schedule>=1.2.0
+requests>=2.28.0
+Flask-Mail
+reportlab>=4.0
+openpyxl>=3.1
